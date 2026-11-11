@@ -12,7 +12,7 @@ BASE_DOMAIN="${BASE_DOMAIN:-example.com}"
 PULL_SECRET_FILE="${PULL_SECRET_FILE:-./pull-secret.txt}"
 SSH_KEY_FILE="${SSH_KEY_FILE:-./ssh/id_rsa.pub}"
 AWS_PROFILE="${AWS_PROFILE:-default}"
-CHANNEL="${CHANNEL:-stable-4.22}" # You can change this to stable-4.20 if you want to target 4.20 versions or any other channel
+CHANNEL="${CHANNEL:-stable-5.0}" # You can change this to stable-4.22 if you want to target 4.22 versions or any other channel
 
 MASTER_FILE="./instances/master"
 WORKER_FILE="./instances/worker"
